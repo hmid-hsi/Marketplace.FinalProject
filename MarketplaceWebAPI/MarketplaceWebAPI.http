@@ -1,0 +1,6 @@
+@MarketplaceWebAPI_HostAddress = http://localhost:5032
+
+GET {{MarketplaceWebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

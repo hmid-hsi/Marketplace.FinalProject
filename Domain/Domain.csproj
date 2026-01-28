@@ -1,0 +1,47 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Aggregates\FindingAggregates\Observation.cs~RF1fc7920.TMP" />
+    <None Remove="Aggregates\ProductAggregates\Comment.cs~RF158b4a1.TMP" />
+    <None Remove="Aggregates\ProductAggregates\Comment.cs~RF21ff7d.TMP" />
+    <None Remove="Aggregates\ProductAggregates\Comment.cs~RF27a52b.TMP" />
+    <None Remove="Aggregates\ProductAggregates\Comment.cs~RF60a9e9.TMP" />
+    <None Remove="Aggregates\ProductAggregates\Comment.cs~RF6d539c.TMP" />
+    <None Remove="Aggregates\ProductAggregates\Order.cs~RF105999a.TMP" />
+    <None Remove="Aggregates\ProductAggregates\Order.cs~RF106a29e.TMP" />
+    <None Remove="Aggregates\ProductAggregates\Order.cs~RF116293a.TMP" />
+    <None Remove="Aggregates\ProductAggregates\Product.cs~RF19370c3.TMP" />
+    <None Remove="Aggregates\ProductAggregates\Product.cs~RF59e53e.TMP" />
+    <None Remove="Aggregates\ProductAggregates\Product.cs~RF5b6825.TMP" />
+    <None Remove="Aggregates\UserManagementAggregates\Role.cs~RF264b77.TMP" />
+    <None Remove="Enums\InfrastructureEnums\Category.cs~RF73287.TMP" />
+    <None Remove="Enums\InfrastructureEnums\PurchaseState.cs~RF3c534c.TMP" />
+    <None Remove="Frameworks\Abstracts\IMainEntity.cs~RF1f37023.TMP" />
+    <None Remove="Frameworks\Abstracts\IMainEntity.cs~RF38278c.TMP" />
+    <None Remove="Frameworks\Bases\MainEntityBase.cs~RF3a09f8.TMP" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="10.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PublicTools\PublicTools.csproj" />
+    <ProjectReference Include="..\ResponseFramework\ResponseFramework.csproj" />
+  </ItemGroup>
+
+</Project>

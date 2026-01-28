@@ -1,0 +1,60 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Dtos\FindingDtos\FindingTypeAppDtos\PostFindingTypeAppDto.cs~RF11b2b07.TMP" />
+    <None Remove="Dtos\FindingDtos\FindingTypeAppDtos\PutFindingTypeResultAppDto.cs~RF13a6346.TMP" />
+    <None Remove="Dtos\InfrastructureDtos\CommentDtos\DeleteCommentAppDto.cs~RF1d22cd.TMP" />
+    <None Remove="Dtos\InfrastructureDtos\CommentDtos\DeleteCommentResultAppDto.cs~RF1e410e.TMP" />
+    <None Remove="Dtos\InfrastructureDtos\CommentDtos\GetCommentAppDto.cs~RF15d702d.TMP" />
+    <None Remove="Dtos\InfrastructureDtos\CommentDtos\GetCommentAppDto.cs~RF5597fc.TMP" />
+    <None Remove="Dtos\InfrastructureDtos\CommentDtos\GetCommentAppDto.cs~RF67fbb0.TMP" />
+    <None Remove="Dtos\InfrastructureDtos\CommentDtos\PostCommentAppDto.cs~RF5cfbd5.TMP" />
+    <None Remove="Dtos\InfrastructureDtos\CommentDtos\PostCommentResultAppDto.cs~RF202d6e3.TMP" />
+    <None Remove="Dtos\InfrastructureDtos\CommentDtos\PostCommentResultAppDto.cs~RF24f405.TMP" />
+    <None Remove="Dtos\InfrastructureDtos\CommentDtos\PostCommentResultAppDto.cs~RF4d29f7.TMP" />
+    <None Remove="Dtos\InfrastructureDtos\OrderDetailDtos\PutOrderDetailAppDto.cs~RF17d3de6.TMP" />
+    <None Remove="Dtos\InfrastructureDtos\OrderDtos\DeleteOrderAppDto.cs~RF1295658.TMP" />
+    <None Remove="Dtos\InfrastructureDtos\OrderDtos\PostOrderResultAppDto.cs~RF1347bec.TMP" />
+    <None Remove="Dtos\InfrastructureDtos\OrderDtos\PostOrderResultAppDto.cs~RF13b1acf.TMP" />
+    <None Remove="Dtos\InfrastructureDtos\ProductDtos\PutProductAppDto.cs~RF12bb5d4.TMP" />
+    <None Remove="Dtos\UserManagementDtos\AccountAppDtos\SignInAppDto.cs~RF19842a.TMP" />
+    <None Remove="Dtos\UserManagementDtos\AccountAppDtos\SignInResultDto.cs~RF10570b.TMP" />
+    <None Remove="Dtos\UserManagementDtos\AccountAppDtos\SignInResultDto.cs~RF80ece.TMP" />
+    <None Remove="Dtos\UserManagementDtos\UserAppDtos\EditUserAppDto.cs~RF10d5b33.TMP" />
+    <None Remove="Dtos\UserManagementDtos\UserAppDtos\EditUserAppDto.cs~RF11154a8.TMP" />
+    <None Remove="Dtos\UserManagementDtos\UserAppDtos\EditUserRolesAppDto.cs~RF10df948.TMP" />
+    <None Remove="Dtos\UserManagementDtos\UserAppDtos\GetUserAppDto.cs~RF10ea391.TMP" />
+    <None Remove="Dtos\UserManagementDtos\UserAppDtos\UserIdentificationAppDto.cs~RF1158ede.TMP" />
+    <None Remove="Dtos\UserManagementDtos\UserAppDtos\UserIdentificationAppDto.cs~RFab731d.TMP" />
+    <None Remove="GlobalUsing.cs~RF2da993.TMP" />
+    <None Remove="Services\Contracts\InfrastructureContracts\ICommentService.cs~RF25db48.TMP" />
+    <None Remove="Services\Contracts\InfrastructureContracts\IOrderDetailService.cs~RF4f036a.TMP" />
+    <None Remove="Services\Contracts\InfrastructureContracts\IOrderService.cs~RF12f802a.TMP" />
+    <None Remove="Services\Contracts\UserManagementContracts\IJwtService.cs~RF13646b9.TMP" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Frameworks\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Http" Version="2.3.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity" Version="2.3.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="10.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Domain\Domain.csproj" />
+    <ProjectReference Include="..\EFCore\EFCore.csproj" />
+    <ProjectReference Include="..\PublicTools\PublicTools.csproj" />
+    <ProjectReference Include="..\RepositoryDesignPattern\RepositoryDesignPattern.csproj" />
+    <ProjectReference Include="..\ResponseFramework\ResponseFramework.csproj" />
+  </ItemGroup>
+
+</Project>

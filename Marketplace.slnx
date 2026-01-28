@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/Application/">
+    <Project Path="Application/Application.csproj" Id="4fc56d2b-3f05-4c31-86c1-ef28faf089d4" />
+  </Folder>
+  <Folder Name="/Common/">
+    <Project Path="PublicTools/PublicTools.csproj" Id="88a496d0-c9da-447f-bb04-872f0a2918ec" />
+    <Project Path="ResponseFramework/ResponseFramework.csproj" Id="b95f682d-513f-4b64-a980-63947d26c5fb" />
+  </Folder>
+  <Folder Name="/Domain/">
+    <Project Path="Domain/Domain.csproj" Id="1b1ac39e-5aff-48b1-aaf3-c343d6f5a7ba" />
+  </Folder>
+  <Folder Name="/Endpoint/">
+    <Project Path="MarketplaceWebAPI/MarketplaceWebAPI.csproj" Id="526deecf-0bfa-4fc8-8aaf-e831cb887ebd" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="EFCore/EFCore.csproj" Id="19227e60-fc8f-4344-87fe-d3d23d56e0b8" />
+    <Project Path="RepositoryDesignPattern/RepositoryDesignPattern.csproj" Id="eef21f87-ef2f-43e5-b665-b225514777e0" />
+  </Folder>
+</Solution>
